@@ -10,7 +10,7 @@ https://api.lyze.ai/
 #### - token_list API : Get token list ```/token_list```
   * no parameters. Just return available token list.
   ```
-  GET https://test-api.lyze.ai/token_list
+  GET https://api.lyze.ai/token_list
   ```
   * result
   ```
@@ -47,9 +47,9 @@ https://api.lyze.ai/
   ```
   ```
   * example
-  GET https://test-api.lyze.ai/indicator?token_id={$TICKER}&start_date={$START_DAY_INFO}&end_date={$END_DAY_INFO}&id={$INDICATOR_ID}
+  GET https://api.lyze.ai/indicator?token_id={$TICKER}&start_date={$START_DAY_INFO}&end_date={$END_DAY_INFO}&id={$INDICATOR_ID}
 
-  GET https://test-api.lyze.ai/indicator?token_id=snt&start_date=20190401&end_date=20190403&id=account_activity
+  GET https://api.lyze.ai/indicator?token_id=snt&start_date=20190401&end_date=20190403&id=account_activity
   ```
   * result
   ```
