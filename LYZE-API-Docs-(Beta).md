@@ -3,7 +3,7 @@
 ```bash
 API Endpoint
 
-https://test-api.lyze.ai/
+https://api.lyze.ai/
 ```
 
 ### BTC & ETH & ERC20
