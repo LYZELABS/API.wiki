@@ -39,7 +39,7 @@ https://api.lyze.ai/
   ```
 
 #### - Indicator API : Get indicator info ```/indicator```
-  * Indicator 종류 (4가지)
+  * Indicator 종류 (8가지)
   ```
    csi : 단위 시간 당, 온체인 종합지수 (LYZE에서 개발)
    account_activity : 단위 시간 당, 온체인 지갑(account) 활성도 지수 (LYZE에서 개발)
