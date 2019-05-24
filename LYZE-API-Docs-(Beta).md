@@ -14,9 +14,28 @@ https://api.lyze.ai/
   ```
   * result
   ```
-  {
-      #TODO IMPLEMENTED
-  }
+  "tokens": [
+      {
+        "id": "ETH",
+        "name": "Ethereum",
+        "erc20_token_address": null
+      },
+      {
+        "id": "BNB",
+        "name": "Binance Coin",
+        "erc20_token_address": "0xB8c77482e45F1F44dE1745F52C74426C631bDD52"
+      },
+      {
+        "id": "MKR",
+        "name": "Maker",
+        "erc20_token_address": "0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2"
+      },
+      {
+        "id": "USDC",
+        "name": "USD Coin",
+        "erc20_token_address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+      } ...
+
   ```
 
 #### - Indicator API : Get indicator info ```/indicator```
@@ -24,14 +43,17 @@ https://api.lyze.ai/
   ```
    csi : 단위 시간 당, 온체인 종합지수 (LYZE에서 개발)
    account_activity : 단위 시간 당, 온체인 지갑(account) 활성도 지수 (LYZE에서 개발)
-   transfer_cnt : 단위 시간 당, 온체인 전송 횟수 
-   nvt : 단위 시간 당, Network / Value Transaction Ratio 
+   transfer_cnt : 단위 시간 당, 온체인 전송 횟수
+   transfer_volume : 단위 시간 당, 온체인 전송 총량
+   nvt : 단위 시간 당, Network / Value Transaction Ratio
+   newbie_account : 단위 기간 동안 처음으로 등장한 어카운트의 숫자 
+   active_account : 단위 기간 동안 활동한 어카운트의 숫자 
 
-  *INDICATOR_ID = [csi, account_activity, transfer_cnt, nvt]
+  *INDICATOR_ID = [csi, account_activity, transfer_cnt, transfer_volume, nvt, newbie_account, active_account]
   ```
-  * 서비스 가능 Coin/Token (추후 token_list API를 통해 제공)
+  * 서비스 가능 Coin/Token
   ```
-  BTC, ETH, BNB, MKR, CRO, BAT, USDC, REP, TUSD, ZRX, ZIL, LINK, HOT, AE, NPXS, HT, PAX
+  ETH, BNB, MKR, CRO, BAT, USDC, REP, TUSD, ZRX, ZIL, LINK, HOT, AE, NPXS, HT, PAX
   THETA, INB, SNT, DAI, WTC, GNT, PPT, WAS, MCO, GUSD, R, LRC, MANA, LOOM, ELF, POWR, 
   BNT, NEXO, DENT, STORJ, DGD, ODEM, POLY, EURS, LKY, VERI, QNT
   ```
