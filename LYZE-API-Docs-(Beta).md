@@ -7,10 +7,10 @@ https://api.lyze.ai/
 ```
 
 ### BTC & ETH & ERC20
-#### - token_list API : Get token list ```/token_list```
+#### - token_list API : Get token list ```/token-list```
   * no parameters. Just return available token list.
   ```
-  GET https://api.lyze.ai/token_list
+  GET https://api.lyze.ai/token-list
   ```
   * result
   ```
@@ -38,19 +38,21 @@ https://api.lyze.ai/
 
   ```
 
-#### - Indicator API : Get indicator info ```/indicator```
+#### - Indicator API : Get indicator info ```/indicator/{$INDICATOR_ID}```
   * Indicator 종류 (8가지)
   ```
    csi : 단위 시간 당, 온체인 종합지수 (LYZE에서 개발)
    account_activity : 단위 시간 당, 온체인 지갑(account) 활성도 지수 (LYZE에서 개발)
-   transfer_cnt : 단위 시간 당, 온체인 전송 횟수
+   transfer_count : 단위 시간 당, 온체인 전송 횟수
    transfer_volume : 단위 시간 당, 온체인 전송 총량
    nvt : 단위 시간 당, Network / Value Transaction Ratio
    newbie_account : 단위 기간 동안 처음으로 등장한 어카운트의 숫자 
    active_account : 단위 기간 동안 활동한 어카운트의 숫자 
-
-  *INDICATOR_ID = [csi, account_activity, transfer_cnt, transfer_volume, nvt, newbie_account, active_account]
   ```
+
+
+> INDICATOR_ID = [csi, account_activity, transfer_count, transfer_volume, nvt, newbie_account, active_account]
+
   * 서비스 가능 Coin/Token
   ```
   ETH, BNB, MKR, CRO, BAT, USDC, REP, TUSD, ZRX, ZIL, LINK, HOT, AE, NPXS, HT, PAX
@@ -63,15 +65,14 @@ https://api.lyze.ai/
   {
       token_id : TICKER (SNT, MKR ...),
       start_date : START_DAY_INFO (eg. 20190401),
-      end_date : END_DAY_INFO (eg. 20190403),
-      id : INDICATOR_ID* (eg. BNB,BAT,CRO...)
+      end_date : END_DAY_INFO (eg. 20190403)
   }
   ```
   ```
   * example
-  GET https://api.lyze.ai/indicator?token_id={$TICKER}&start_date={$START_DAY_INFO}&end_date={$END_DAY_INFO}&id={$INDICATOR_ID}
+  GET https://api.lyze.ai/indicator/{$INDICATOR_ID}?token_id={$TICKER}&start_date={$START_DAY_INFO}&end_date={$END_DAY_INFO}
 
-  GET https://api.lyze.ai/indicator?token_id=snt&start_date=20190401&end_date=20190403&id=account_activity
+  GET https://api.lyze.ai/indicator/account_activity?token_id=snt&start_date=20190401&end_date=20190403
   ```
   * result
   ```
