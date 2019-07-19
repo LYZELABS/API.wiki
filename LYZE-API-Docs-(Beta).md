@@ -39,21 +39,21 @@ https://api.lyze.ai/
   ```
 
 #### - Indicator API : Get indicator info ```/indicator/{$INDICATOR_ID}```
-  * Indicator 종류 (8가지)
+  * Indicator 종류 (8가지) Types of indicator (8)
   ```
-   csi : 단위 시간 당, 온체인 종합지수 (LYZE에서 개발)
-   account_activity : 단위 시간 당, 온체인 지갑(account) 활성도 지수 (LYZE에서 개발)
-   transfer_count : 단위 시간 당, 온체인 전송 횟수
-   transfer_volume : 단위 시간 당, 온체인 전송 총량
-   nvt : 단위 시간 당, Network / Value Transaction Ratio
-   newbie_account : 단위 기간 동안 처음으로 등장한 어카운트의 숫자 
-   active_account : 단위 기간 동안 활동한 어카운트의 숫자 
+   csi : 단위 시간 당, 온체인 종합지수 (LYZE에서 개발) | On-Chain Comprehensive Index Per Unit Time
+   account_activity : 단위 시간 당, 온체인 지갑(account) 활성도 지수 (LYZE에서 개발) | On-Chain Account Activity Index Per Unit Time
+   transfer_count : 단위 시간 당, 온체인 전송 횟수 | Number of On-Chain transactions Per Unit time
+   transfer_volume : 단위 시간 당, 온체인 전송 총량 | Total Amount of On-Chain transactions Per Unit Time
+   nvt : 단위 시간 당, Network / Value Transaction Ratio | Network to Value Ratio (Per Unit Time)
+   newbie_account : 단위 기간 동안 처음으로 등장한 어카운트의 숫자 | Number of newly created accounts per unit period
+   active_account : 단위 기간 동안 활동한 어카운트의 숫자 | Number of active accounts per unit period
   ```
 
 
 > INDICATOR_ID = [csi, account_activity, transfer_count, transfer_volume, nvt, newbie_account, active_account]
 
-  * 서비스 가능 Coin/Token
+  * 서비스 가능 Coin/Token (List of supported cryptos)
   ```
   ETH, BNB, MKR, CRO, BAT, USDC, REP, TUSD, ZRX, ZIL, LINK, HOT, AE, NPXS, HT, PAX
   THETA, INB, SNT, DAI, WTC, GNT, PPT, WAS, MCO, GUSD, R, LRC, MANA, LOOM, ELF, POWR, 
