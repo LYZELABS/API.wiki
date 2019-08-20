@@ -42,7 +42,6 @@ https://api.lyze.ai/
   * Indicator 종류 (8가지) Types of indicator (8)
   ```
    csi : 단위 시간 당, 온체인 종합지수 (LYZE에서 개발) | On-Chain Comprehensive Index Per Unit Time
-
    account_activity : 단위 시간 당, 온체인 지갑(account) 활성도 지수 (LYZE에서 개발) | On-Chain Account Activity Index Per Unit Time
    transfer_count : 단위 시간 당, 온체인 전송 횟수 | Number of On-Chain transactions Per Unit time
    transfer_volume : 단위 시간 당, 온체인 전송 총량 | Total Amount of On-Chain transactions Per Unit Time
