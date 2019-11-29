@@ -396,8 +396,9 @@ req_params = {
 }
 res = requests.get(url, headers = req_header, params = req_params)
 print(json.dumps(json.loads(res.text), indent = 2))  ```
+
   * result
-  ```
+```
   {
   "statusCode": 200,
   "METHOD": "GET",
@@ -418,7 +419,8 @@ print(json.dumps(json.loads(res.text), indent = 2))  ```
     }
   ]
 }
-  ```
+```
+
   * BTC와 ETH의 경우는 현재 Weekly로 제공됩니다. Parameter에 day_info로 입력된 날짜가 포함된 주차의 데이터를 제공합니다.
   * BTC와 ETH에서 리턴된 날짜는 해당 주의 첫 날짜를 나타냅니다. eg) "day_info": "20190403" 는 20190403 ~ 20190409의 주간 데이터를 의미합니다.
   * Limitation
