@@ -353,8 +353,46 @@ print(json.dumps(json.loads(res.text), indent = 2))
 
 ### BTC & ETH realtime onchain data 
 #### - token_list API : Get token list ```/token-list```
-
-
+ * parameters
+  ```
+  {
+      token: TICKER (BTC or ETH)
+  }
+  ```
+ * example
+  ```
+import requests
+import json
+url = 'https://apis.lyze.ai/onchain_realtime'
+req_header = {
+    'x-api-key': 'OBFbJwlMp96I4VzWtuMvM9ej5vhClWErEOITNldh'
+}
+req_params = {
+    'token':'BTC'
+}
+res = requests.get(url, headers = req_header, params = req_params)
+print(json.dumps(json.loads(res.text), indent = 2))
+  ```
+ * result
+```
+{
+  "statusCode": 200,
+  "Calculation time": "1.11 Secs",
+  "body": {
+    "inputs": {
+      "token": "BTC"
+    },
+    "result": {
+      "ts": "2019-11-29 06:04:05",
+      "block_num": 605859.0,
+      "active24h_count": 711559.0,
+      "newbie24h_count": 368225.0,
+      "tx24h_count": 310015.0,
+      "tx24h_volume": 500523.69481916
+    }
+  }
+}
+```
 
 
 
