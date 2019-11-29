@@ -15,7 +15,7 @@ import requests
 import json
 url = 'https://apis.lyze.ai/token-list'
 req_header = {
-    'x-api-key': 'OBFbJwlMp96I4VzWtuMvM9ej5vhClWErEOITNldh'
+    'x-api-key': 'AUTH_KEY'
 }
 res = requests.get(url, headers = req_header, params = req_params)
 print(json.dumps(json.loads(res.text), indent = 2))
@@ -365,7 +365,7 @@ import requests
 import json
 url = 'https://apis.lyze.ai/onchain_realtime'
 req_header = {
-    'x-api-key': 'OBFbJwlMp96I4VzWtuMvM9ej5vhClWErEOITNldh'
+    'x-api-key': 'AUTH_KEY'
 }
 req_params = {
     'token':'BTC'
@@ -438,7 +438,7 @@ url = 'https://apis.lyze.ai/indicator/csi'
 #url = 'https://apis.lyze.ai/indicator/newbie_account'
 #url = 'https://apis.lyze.ai/indicator/active_account'
 req_header = {
-  'x-api-key': 'OBFbJwlMp96I4VzWtuMvM9ej5vhClWErEOITNldh'
+  'x-api-key': 'AUTH_KEY'
 }
 req_params = {
   'token_id':'BNB',
