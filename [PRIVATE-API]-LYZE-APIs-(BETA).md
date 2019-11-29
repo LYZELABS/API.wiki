@@ -473,8 +473,6 @@ print(json.dumps(json.loads(res.text), indent = 2))
 }
 ```
 
-  * BTC와 ETH의 경우는 현재 Weekly로 제공됩니다. Parameter에 day_info로 입력된 날짜가 포함된 주차의 데이터를 제공합니다.
-  * BTC와 ETH에서 리턴된 날짜는 해당 주의 첫 날짜를 나타냅니다. eg) "day_info": "20190403" 는 20190403 ~ 20190409의 주간 데이터를 의미합니다.
   * Limitation
     * FREE USER의 경우 Start date 와 End Date의 갭은 최대 1년입니다. (For free user, the maximum time frame between the start/end date is 365 days or 1 year. )
 
