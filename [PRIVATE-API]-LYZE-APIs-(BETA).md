@@ -386,6 +386,12 @@ print(json.dumps(json.loads(res.text), indent = 2))
 import requests
 import json
 url = 'https://apis.lyze.ai/indicator/csi'
+#url = 'https://apis.lyze.ai/indicator/account_activity'
+#url = 'https://apis.lyze.ai/indicator/transfer_count'
+#url = 'https://apis.lyze.ai/indicator/transfer_volume'
+#url = 'https://apis.lyze.ai/indicator/nvt'
+#url = 'https://apis.lyze.ai/indicator/newbie_account'
+#url = 'https://apis.lyze.ai/indicator/active_account'
 req_header = {
   'x-api-key': 'OBFbJwlMp96I4VzWtuMvM9ej5vhClWErEOITNldh'
 }
@@ -400,7 +406,7 @@ print(json.dumps(json.loads(res.text), indent = 2))
 
   * result
 ```
-  {
+{
   "statusCode": 200,
   "METHOD": "GET",
   "job": "csi",
