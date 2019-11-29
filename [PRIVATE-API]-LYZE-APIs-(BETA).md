@@ -387,15 +387,15 @@ import requests
 import json
 url = 'https://apis.lyze.ai/indicator/csi'
 req_header = {
-    'x-api-key': 'OBFbJwlMp96I4VzWtuMvM9ej5vhClWErEOITNldh'
+  'x-api-key': 'OBFbJwlMp96I4VzWtuMvM9ej5vhClWErEOITNldh'
 }
 req_params = {
-    'token_id':'USDT',
-    'start_date' : '20190620',
-    'end_date' : '20190621'
+  'token_id':'BNB',
+  'start_date' : '20190620',
+  'end_date' : '20190621'
 }
 res = requests.get(url, headers = req_header, params = req_params)
-print(json.dumps(json.loads(res.text), indent = 2))  ```
+print(json.dumps(json.loads(res.text), indent = 2))  
 ```
 
   * result
@@ -407,16 +407,16 @@ print(json.dumps(json.loads(res.text), indent = 2))  ```
   "input": {
     "end_date": "20190621",
     "start_date": "20190620",
-    "token_id": "USDT"
+    "token_id": "BNB"
   },
   "data": [
     {
       "day_info": "20190620",
-      "csi": 50.2946032884
+      "csi": 52.2274539701
     },
     {
       "day_info": "20190621",
-      "csi": 55.1831704762
+      "csi": 52.0760260473
     }
   ]
 }
