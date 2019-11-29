@@ -396,6 +396,7 @@ req_params = {
 }
 res = requests.get(url, headers = req_header, params = req_params)
 print(json.dumps(json.loads(res.text), indent = 2))  ```
+```
 
   * result
 ```
