@@ -381,8 +381,8 @@ print(json.dumps(json.loads(res.text), indent = 2))
       end_date : END_DAY_INFO (eg. 20190403)
   }
   ```
-  ```
   * example
+  ```
 import requests
 import json
 url = 'https://apis.lyze.ai/indicator/csi'
