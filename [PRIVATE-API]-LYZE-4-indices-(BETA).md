@@ -6,9 +6,17 @@ API Endpoint
 https://apis.lyze.ai/
 ```
 
-### ERC20 ONLY
+### ERC20 ONLY 
+LYZE 플랫폼에서 서비스하고 있는 ERC20 토큰만 가능.
+ERC20 토큰 추가는 LYZE에게 문의 바랍니다.
+
 #### - token_list API : Get token list ```/lyze_4indices```
-  * no parameters. Just return available token list.
+  * parameters
+  ```
+  {
+      contract_address : Token contract address (0xf8b358b3397a8ea5464f8cc753645d42e14b79ea ...),
+  }
+  ```
 
   ```
 import requests
