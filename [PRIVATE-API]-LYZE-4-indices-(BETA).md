@@ -60,7 +60,6 @@ print(json.dumps(json.loads(res.text), indent = 2))
   ```
 
 
-  * Limitation
-    * FREE USER의 경우 Start date 와 End Date의 갭은 최대 1년입니다. (For free user, the maximum time frame between the start/end date is 365 days or 1 year. )
+  * ERC20 토큰의 규모와 활동도에 따라 return 시간이 달라질 수 있습니다. 
 
 
