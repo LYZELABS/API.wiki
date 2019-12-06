@@ -23,7 +23,7 @@ import requests
 import json
 url = 'https://apis.lyze.ai/lyze_4indices'
 req_header = {
-    'x-api-key': 'OBFbJwlMp96I4VzWtuMvM9ej5vhClWErEOITNldh'
+    'x-api-key': 'API TOKEN'
 }
 req_params = {
     'token_address' : '0xf8b358b3397a8ea5464f8cc753645d42e14b79ea'
