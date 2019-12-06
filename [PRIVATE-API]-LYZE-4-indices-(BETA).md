@@ -6,7 +6,7 @@ API Endpoint
 https://apis.lyze.ai/
 ```
 
-### BTC & ETH & ERC20
+### ERC20 ONLY
 #### - token_list API : Get token list ```/lyze_4indices```
   * no parameters. Just return available token list.
 
