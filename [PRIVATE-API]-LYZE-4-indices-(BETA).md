@@ -27,7 +27,7 @@ req_header = {
     'x-api-key': 'API TOKEN'
 }
 req_params = {
-    'token_address' : '0xf8b358b3397a8ea5464f8cc753645d42e14b79ea'
+    'contract_address' : '0xf8b358b3397a8ea5464f8cc753645d42e14b79ea'
 }
 res = requests.get(url, headers = req_header, params = req_params)
 print(json.dumps(json.loads(res.text), indent = 2))
@@ -40,7 +40,7 @@ print(json.dumps(json.loads(res.text), indent = 2))
     "Calculation time": "15.99 Secs",
     "body": {
         "inputs": {
-            "token_address": "0xf8b358b3397a8ea5464f8cc753645d42e14b79ea"
+            "contract_address": "0xf8b358b3397a8ea5464f8cc753645d42e14b79ea"
         },
         "result": {
             "ADI": 2.842203808921002,
